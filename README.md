@@ -4,7 +4,7 @@ An in-depth exploration of Unreal's Quartz system completed as a student project
 
 
 
-This project was created in Unreal Engine 5.4.1.
+This project was created in Unreal Engine 5.6.1.
 
 
 
@@ -48,6 +48,4 @@ to the currently playing music or non-harmonic.
 7\. A jukebox system that continuously loops a playlist, but also allows the player to change the currently
 
 playing music.
-
-
 
